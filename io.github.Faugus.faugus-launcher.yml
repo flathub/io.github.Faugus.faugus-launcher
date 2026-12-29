@@ -84,8 +84,8 @@ modules:
         - -Dflatpak_build=true
     sources:
       - type: archive
-        url: https://github.com/Faugus/faugus-launcher/archive/refs/tags/2.7.2.tar.gz
-        sha256: 90a52c1c8bd39937842e992e82bb0f8cec2501d65ea97d9fff0189c0865610a2
+        url: https://github.com/Faugus/faugus-launcher/archive/refs/tags/2.7.3.tar.gz
+        sha256: d140f78e8bfdf6f95252ebe2da3340b1c8674b2edba9652d049efe827beaa665
 
     modules:
       - modules/python3-icoextract.json
